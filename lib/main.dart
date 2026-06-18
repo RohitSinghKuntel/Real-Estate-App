@@ -39,7 +39,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: '𝓡𝓮𝓷𝓽 & 𝓡𝓮𝓼𝓽',
+      title: '𝓡𝓮𝓷𝓽 & Rest',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         primarySwatch: Colors.blue,
